@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>A Little Garden of Butterflies</title><meta name="description" content="Meet five butterflies and discover their wing colours, where they live, and what they eat."><style>html,body{margin:0;padding:0;min-height:100%;}@font-face {
+  font-family: 'Rubik';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(assets/cc6a4222027f8e57ff86.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Rubik';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url(assets/8933b99a948ee11f489b.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'DM Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(assets/b0ae3e89a7d3ef2b1838.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'DM Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(assets/376427b5322148d8de1e.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'DM Sans';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(assets/b79a2ea7a38f33fd96a2.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'DM Sans';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(assets/2a8e7f713ee79fbccdef.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Playfair Display';
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url(assets/ef1515fa19156794b36e.ttf) format('truetype');
+}
+</style></head><body>
+<style>
+
+
+#lwg{position:fixed;inset:0;z-index:9000;overflow:auto;color:#512a42;background:#fff0f5;font:14px 'DM Sans',Arial,sans-serif}#lwg *{box-sizing:border-box}#lwg button{font:inherit;cursor:pointer}#lwg [hidden]{display:none!important}#lwg .home{min-height:100%;position:relative;overflow:hidden;display:flex;flex-direction:column;align-items:center;background:radial-gradient(ellipse at 50% 80%,#f8cddc,#efaec8 55%,#e39ab8);color:#50283f}#lwg header{position:relative;z-index:2;text-align:center;padding:7vh 16px 10px}#lwg .eyebrow{letter-spacing:.32em;text-transform:uppercase;font-size:11px;color:#63344e}#lwg h1,#lwg h2{font-family:'Playfair Display',Georgia,serif;font-weight:500;font-style:italic;line-height:1.08}#lwg h1{font-size:clamp(53px,10vw,145px);letter-spacing:-.05em;margin:15px 0;color:inherit}#lwg header p{color:#593349;letter-spacing:.08em}#lwg .rule{display:flex;align-items:center;justify-content:center;gap:13px;color:#8e4868}#lwg .rule:before,#lwg .rule:after{content:'';width:52px;height:1px;background:#8e4868}#lwg .hint,#lwg .nav button{border:1px solid #97516f;border-radius:30px;padding:10px 17px;background:#ffffff12;color:inherit}#lwg .hint{margin-top:12px;font-size:12px}#lwg .garden{position:relative;width:min(1180px,98%);height:clamp(330px,42vw,510px);margin-top:auto;z-index:2}#lwg .butterfly{position:absolute;transform:translate(-50%,-50%);width:clamp(95px,17vw,215px);padding:0;border:0;background:none;color:#50283f;animation:lwg-float 5s ease-in-out infinite;animation-delay:var(--delay)}#lwg svg{width:100%;height:auto}#lwg .butterfly svg{filter:drop-shadow(0 15px 11px #5c27465c);transition:transform .25s,filter .25s}#lwg .butterfly:is(:hover,:focus-visible) svg{transform:scale(1.14);filter:drop-shadow(0 0 18px #fff1faab)}#lwg .name{display:block;opacity:0;letter-spacing:.13em;text-transform:uppercase;font-size:10px;white-space:nowrap}#lwg .butterfly:is(:hover,:focus-visible) .name{opacity:1}@keyframes lwg-float{0%,100%{translate:0 0;rotate:-3deg}50%{translate:0 -20px;rotate:4deg}}#lwg .shelf{position:absolute;bottom:0;width:100%;height:16%;background:linear-gradient(#ffe6ef,#f3c2d4)}#lwg .footer{position:relative;z-index:3;font-size:11px;text-align:center;margin:18px;color:#653650}#lwg .detail{min-height:100%;padding:25px clamp(20px,6vw,100px) 60px}#lwg .back{border:0;background:none;color:#653650;font-size:11px;letter-spacing:.18em;text-transform:uppercase;padding:12px 0}#lwg .detail-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(25px,6vw,100px);align-items:center;max-width:1280px;margin:3vh auto}#lwg .art{display:grid;grid-template-columns:1.2fr .8fr;gap:18px;align-items:center}#lwg .oval{border-radius:48% 48% 45% 45%;background:#efd0e1;aspect-ratio:.78;display:grid;place-items:center}#lwg .oval svg{width:105%;filter:drop-shadow(0 14px 12px #75425c4d);animation:lwg-float 6s ease-in-out infinite}#lwg .small-art{display:grid;gap:16px}#lwg .small-art .oval{aspect-ratio:1;background:#f4dce8}#lwg .small-art .oval+ .oval{background:#f2c5d6}#lwg h2{font-size:clamp(44px,5.5vw,76px);margin:12px 0 30px;color:inherit}#lwg .detail .eyebrow,#lwg .fact-label{color:#70455e}#lwg .tags{display:flex;flex-wrap:wrap;gap:8px}#lwg .tag{border:1px solid #c892ac;border-radius:30px;padding:5px 11px;font-size:10px;letter-spacing:.12em;text-transform:uppercase}#lwg .facts{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin:25px 0}#lwg .fact-label{font-size:10px;text-transform:uppercase;letter-spacing:.15em;margin-bottom:7px}#lwg .description{border-top:1px solid #e5bacf;padding-top:22px;line-height:1.9;color:#623c52}#lwg .didyou{border-left:2px solid #b76b91;padding-left:15px;margin-top:25px;font:italic 15px/1.6 Georgia,serif}#lwg .nav{display:flex;gap:10px;justify-content:space-between;margin-top:35px}#lwg .disclaimer{max-width:750px;margin:35px auto 0;text-align:center;font-size:11px;color:#70455e}@media(max-width:720px){#lwg .garden{height:420px;display:grid;grid-template-columns:repeat(2,1fr);grid-template-rows:repeat(3,1fr);align-items:center;justify-items:center;padding:15px}#lwg .butterfly{position:relative;left:auto!important;top:auto!important;transform:none;width:min(33vw,155px)}#lwg .butterfly:last-child{grid-column:1/-1}#lwg .detail-grid{grid-template-columns:1fr}#lwg .art{max-width:470px}}@media(hover:none){#lwg .name{opacity:1}}@media(prefers-reduced-motion:reduce){#lwg *,#lwg *:before{animation:none!important;transition:none!important}}
+
+#L3482832595{z-index:9001;pointer-events:none}#L3482832595 .page-content{pointer-events:none}#L3482832595 bodycopy{position:absolute;inset:0 0 auto;display:block;width:100%;min-height:0!important;padding:calc(7vh + 13px) 16px 0;text-align:center;pointer-events:none;font:14px 'DM Sans',Arial,sans-serif;color:#50283f}
+#L3482832595 bodycopy h1{font:italic 500 clamp(53px,10vw,145px)/1.08 'Playfair Display',Georgia,serif;letter-spacing:-.05em;margin:15px 0 0;color:inherit;pointer-events:auto}
+#L3482832595 bodycopy h2{font:14px 'DM Sans',Arial,sans-serif;color:#593349;letter-spacing:.08em;margin:43px 0 0;pointer-events:auto}
+#L3482832595 bodycopy :is(h1,h2){width:fit-content;max-width:100%;margin-inline:auto}
+body:has(#lwg .home[hidden]) #L3482832595 bodycopy{display:none}
+body:has(#L3482832595 bodycopy h1) #lwg header>h1,body:has(#L3482832595 bodycopy h2) #lwg header>p{visibility:hidden}
+
+#lwg .character{display:block;width:100%;aspect-ratio:1;background-image:url('assets/c1b1e1d7d2fd3bc79f04.png');background-size:300% 200%;background-position:var(--x) var(--y);background-repeat:no-repeat;transform:rotate(var(--angle))}#lwg .butterfly .character{filter:drop-shadow(0 10px 8px #5c27464a);transition:transform .25s,filter .25s}#lwg .butterfly:is(:hover,:focus-visible) .character{transform:scale(1.12);filter:drop-shadow(0 0 14px #fff1faab)}#lwg .oval .character{animation:lwg-float 6s ease-in-out infinite}
+#lwg img.character{background:none;object-fit:contain;aspect-ratio:1;height:auto}
+#L3482832595 bodycopy{transform:translateY(var(--lwg-scroll-offset,0px))}
+#lwg .garden img.character{height:auto;width:100%;aspect-ratio:1;object-fit:contain;scale:var(--character-scale,1)}
+#lwg .garden .butterfly:nth-child(1){--character-scale:1}
+#lwg .garden .butterfly:nth-child(2){--character-scale:1}
+#lwg .garden .butterfly:nth-child(3){--character-scale:1.12}
+#lwg .garden .butterfly:nth-child(4){--character-scale:1.01}
+#lwg .garden .butterfly:nth-child(5){--character-scale:1.24}
+
+#lwg .garden{--gap:clamp(16px,2vw,28px);display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:var(--gap);align-items:center;width:min(1180px,100%);height:auto;padding:38px var(--gap) 45px;margin-block:auto;box-sizing:border-box}
+#lwg .garden .butterfly{position:relative;inset:auto!important;transform:none;width:100%;max-width:205px;justify-self:center;animation-name:lwg-grid-float}
+#lwg .garden img.character{scale:none;width:100%;height:auto;aspect-ratio:1;object-fit:contain}
+#lwg .garden .butterfly:is(:hover,:focus-visible) .character{transform:none}
+#lwg .garden .name{white-space:normal;line-height:1.2;min-height:2.4em}
+@keyframes lwg-grid-float{0%,100%{translate:0 0;rotate:0deg}50%{translate:0 -18px;rotate:0deg}}
+@media(max-width:720px){#lwg .garden{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:none;max-width:460px}#lwg .garden .butterfly:last-child{grid-column:1/-1;width:calc((100% - var(--gap))/2)}}
+
+#lwg .art{min-width:0}#lwg .oval{overflow:hidden}#lwg .oval a{position:relative;display:block;width:100%;height:100%;color:white}#lwg .oval img{display:block;width:100%;height:100%;object-fit:cover}#lwg .oval span{position:absolute;inset:auto 0 0;background:linear-gradient(transparent,#281821e8);padding:20px 8px 9%;font:600 clamp(9px,1vw,13px)/1.2 'DM Sans',sans-serif;text-align:center}
+#lwg .tiger-photos .art{grid-template-columns:1fr 1fr;align-items:stretch}#lwg .tiger-photos .small-art{display:contents}#lwg .tiger-photos .oval{background:white;border-radius:18px;aspect-ratio:1;display:flex;flex-direction:column;padding:10px;justify-content:center;position:relative}#lwg .tiger-photos .oval svg{width:100%;height:auto;filter:none;animation:none}#lwg .tiger-photos .oval .tiger-caption{background:none;color:#593349;padding:6px;position:static}#lwg .tiger-photos .disclaimer{display:none}
+#lwg .tiger-photos .oval img.tiger-front{width:100%;height:auto;object-fit:contain;border-radius:8px}
+#lwg .garden .butterfly:last-child img.character{scale:1.24}
+#lwg header>h1{visibility:visible!important}#lwg .lwg-wordmark{display:block;width:min(70vw,730px);max-width:100%;height:auto;margin:auto}#L3482832595 bodycopy h1,#lwg header>.rule{display:none}
+#lwg .lwg-wordmark{filter:drop-shadow(0 1px 0 white) drop-shadow(0 -1px 0 white) drop-shadow(1px 0 0 white) drop-shadow(-1px 0 0 white)}
+#lwg .lwg-title-art{display:block;position:relative;width:min(70vw,730px);margin:auto}#lwg .lwg-title-art .lwg-wordmark{width:100%;filter:none}#lwg .lwg-letter-edge{position:absolute;inset:0;pointer-events:none;clip-path:none}#lwg .lwg-letter-edge .lwg-wordmark{filter:drop-shadow(0 1px 0 white) drop-shadow(0 -1px 0 white) drop-shadow(1px 0 0 white) drop-shadow(-1px 0 0 white)}
+#lwg .lwg-letter-edge .lwg-wordmark{filter:url(#lwg-white-edge)}
+#lwg .lwg-handwriting{display:block;height:auto;overflow:hidden}#lwg .lwg-hand-eyebrow .lwg-handwriting{width:clamp(170px,27vw,300px);margin:auto}#lwg .hint .lwg-handwriting{width:min(75vw,560px)}#lwg header>.lwg-hand-eyebrow{visibility:visible!important}
+#lwg .hint{border-color:transparent}
+#lwg .lwg-species-name{display:block;height:auto;overflow:hidden}#lwg .name .lwg-species-name{width:auto;height:14px;max-width:100%;margin:auto}#lwg .detail h2 .lwg-species-name{width:auto;height:clamp(32px,4vw,64px);max-width:100%}
+@media(min-width:721px){#lwg .garden .butterfly:last-child{max-width:195px;width:calc(100% - 10px)}}
+#lwg .detail-grid:has(.art[hidden]){grid-template-columns:minmax(0,1fr);max-width:760px}
+
+#lwg .detail .art{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:clamp(8px,1.4vw,18px);align-items:center;width:100%}
+#lwg .detail .small-art{display:grid;gap:clamp(8px,1.4vw,18px)}
+#lwg .detail .art .oval{display:flex;flex-direction:column;justify-content:center;align-items:center;aspect-ratio:.78;border-radius:50%;background:#fff;overflow:hidden;padding:12%;position:relative}
+#lwg .detail .small-art .oval{aspect-ratio:1;padding:14%}
+#lwg .detail .art .oval svg{width:100%;max-height:78%;flex-shrink:1}
+#lwg .detail .art .tiger-caption{font-size:clamp(8px,1vw,12px);padding:4px 0}
+#lwg .tiger-photos .art>.oval{padding:7%}#lwg .tiger-photos .oval img.tiger-front{transform:rotate(13deg);overflow:visible;margin-block:8% 6%}
+#lwg .tiger-palette{text-align:center;font:600 clamp(8px,1.25vw,14px)/1.2 'DM Sans',sans-serif;color:#593349}#lwg .tiger-palette ul{list-style:none;padding:0;margin:6px 0 0;display:grid;grid-template-columns:repeat(2,1fr);gap:5px 8px}#lwg .tiger-palette li{white-space:nowrap}#lwg .tiger-palette i{display:block;width:clamp(10px,2vw,22px);aspect-ratio:1;border:1px solid #ccb3ba;border-radius:50%;margin:0 auto 2px;background:var(--swatch)}
+
+#lwg .detail .back,#lwg .detail .nav button,#lwg .detail .eyebrow{font-family:'Rubik','Arial Black',sans-serif;font-weight:800;color:#5b382c;text-transform:uppercase;letter-spacing:.05em;line-height:1.35}
+#lwg .detail .back,#lwg .detail .eyebrow{font-size:clamp(11px,1.15vw,16px)}
+#lwg .detail .nav button{font-size:clamp(10px,1.15vw,15px)}
+
+#L3482832595 bodycopy :is(h3,h4){display:none}body.lwg-editing-copy #L3482832595 bodycopy{display:block!important;position:fixed;inset:54px 20px auto;width:auto;height:calc(100vh - 74px)!important;min-height:calc(100vh - 74px)!important;max-height:none!important;transform:none;overflow:auto;padding:22px;background:#fff0f5;border:1px solid #ce9ab3;border-radius:12px;pointer-events:auto;text-align:left}body.lwg-editing-copy #L3482832595 bodycopy h3{display:block;font:700 20px/1.3 'DM Sans',sans-serif;margin:22px 0 10px}body.lwg-editing-copy #L3482832595 bodycopy h4{display:block;font:400 14px/1.5 'DM Sans',sans-serif;margin:8px 0}#lwg .lwg-edit-copy{margin-left:15px;padding:8px 12px;background:#fff0f5;border:1px solid #ce9ab3;border-radius:20px;color:#50283f}body.lwg-editing-copy #lwg .lwg-edit-copy{position:fixed;top:8px;right:20px}
+
+#lwg .oval .lwg-native-photo{display:block;width:100%;height:auto;max-height:100%;object-fit:contain}#L3482832595 bodycopy :is(media-item,img){display:none}body.lwg-editing-copy #L3482832595 bodycopy :is(media-item,img){display:inline-block;width:min(160px,100%);max-height:180px;object-fit:contain}
+</style>
+<div id="lwg"><svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="lwg-red-name-ink" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -.32 -.65 -.33 0 1.27"/><feComponentTransfer result="redInk"><feFuncA type="linear" slope="3" intercept="-.9"/></feComponentTransfer><feFlood flood-color="#5b382c"/><feComposite operator="in" in2="redInk"/></filter><filter id="lwg-name-ink" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -.32 -.65 -.33 0 1.27" result="ink"/><feFlood flood-color="#5b382c"/><feComposite operator="in" in2="ink"/></filter></svg><section class="home"><header><div class="eyebrow lwg-hand-eyebrow"><svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="lwg-hand-ink" color-interpolation-filters="sRGB"><feColorMatrix type="luminanceToAlpha"/><feComponentTransfer result="ink"><feFuncA type="linear" slope="1.04" intercept="-.04"/></feComponentTransfer><feFlood flood-color="white"/><feComposite operator="in" in2="ink"/></filter></svg><svg class="lwg-handwriting" role="img" aria-label="A little garden of" viewBox="237 276 595 58"><image href="assets/79ecaceaec18ffe8c586.jpg" width="2388" height="1668" preserveAspectRatio="none" filter="url(#lwg-hand-ink)"/></svg></div><h1><svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><filter id="lwg-white-edge" x="-5%" y="-10%" width="110%" height="120%" color-interpolation-filters="sRGB"><feComponentTransfer in="SourceAlpha" result="solid"><feFuncA type="linear" slope="8" intercept="-3.8"/></feComponentTransfer><feMorphology in="solid" operator="dilate" radius="1.25" result="expanded"/><feComposite in="expanded" in2="SourceAlpha" operator="out" result="rim"/><feFlood flood-color="white"/><feComposite in2="rim" operator="in"/></filter></defs></svg><span class="lwg-title-art"><img class="lwg-wordmark" src="assets/75d6e9d5080a06f327f0.png" alt="Butterflies"><span class="lwg-letter-edge" aria-hidden="true"><img class="lwg-wordmark" src="assets/75d6e9d5080a06f327f0.png" alt=""></span></span></h1><div class="rule" aria-hidden="true">◦</div><p class="home-intro">Meet five butterflies and discover their wing colours, where they live, and what they eat.</p><button class="hint" type="button"><svg class="lwg-handwriting" role="img" aria-label="Hover to meet them · Click to explore more" viewBox="347 522 1212 54"><image href="assets/79ecaceaec18ffe8c586.jpg" width="2388" height="1668" preserveAspectRatio="none" filter="url(#lwg-hand-ink)"/></svg></button></header><div class="garden"></div><p class="footer">A playful butterfly field guide · Made for curious little explorers</p></section><section class="detail" hidden><button class="back">↑ Back to the garden</button><div class="detail-grid"><div class="art"><div class="oval"></div><div class="small-art"><div class="oval"></div><div class="oval"></div></div></div><article><div class="eyebrow"></div><h2 tabindex="-1"></h2><div class="tags"></div><div class="facts"></div><p class="description"></p><div class="didyou"><strong>Did you know?</strong><div></div></div><div class="nav"><button>← Previous butterfly</button><button>Next butterfly →</button></div></article></div><p class="disclaimer">Select a photograph to see its original file, photographer and licence.</p></section></div>
+<script>(()=>{
+const data=[
+['Plain Tiger','Danaus chrysippus','#ee9b3d','#52362d','#fff1d8','Orange wings|Warning colours','Warm, sunny places','Flower nectar','Chemical defence','The Plain Tiger wears bright orange wings with black edges and white spots. Its bold colours warn birds that it may taste unpleasant. The caterpillar gets defensive chemicals from the plants it eats.','A bright colour can be a butterfly’s way of saying, “Please don’t eat me!”',11,44],
+['Red Admiral','Vanessa atalanta','#bd543a','#302c30','#fff5e8','Dark wings|Red-orange bands','Gardens and woodland','Nectar and ripe fruit','Camouflage and flight','The Red Admiral has velvety dark wings with bright red-orange bands and little white spots. It is harmless to people. You might spot one sipping juice from very ripe fruit.','Red Admirals sometimes rest with their wings closed to blend into their surroundings.',30,64],
+['Blue Morpho','Morpho peleides','#5268d8','#262e5c','#a5c6fa','Shimmering blue|Rainforest','Tropical rainforests','Fruit juices','Flashing wing colours','Blue Morphos look as if their wings are painted with sunshine and blue sky! Tiny structures on their wing scales reflect light to make the blue shimmer. They are not dangerous to touch, but butterflies are very delicate.','Their blue colour comes mainly from light bouncing off microscopic wing structures.',50,35],
+['Painted Lady','Vanessa cardui','#dba16c','#684b3d','#f5e4d0','Spotted wings|Great traveller','Meadows and gardens','Flower nectar','Fast flight and camouflage','The Painted Lady has orange-brown wings sprinkled with black and white markings. It is harmless to people and can travel amazing distances during migration.','Some Painted Ladies cross seas and deserts on their long journeys!',71,61],
+['Lime Swallowtail','Papilio demoleus','#d9c477','#36352b','#f6edc5','Black & yellow|Citrus visitor','Gardens and warm regions','Flower nectar','Smelly caterpillar defence','The Lime Swallowtail has dark wings decorated with pale yellow patches. Its caterpillar likes citrus plants and can pop out a special smelly organ when threatened. Adult butterflies do not sting people.','Despite its name, this swallowtail species usually has no long tails on its hindwings!',89,44]];
+const root=document.querySelector('#lwg');if(!root)return;
+const find=s=>root.querySelector(s);const home=find('.home'),detail=find('.detail'),garden=find('.garden');let current=0;
+const syncHeadingScroll=()=>document.documentElement.style.setProperty("--lwg-scroll-offset",(-root.scrollTop)+"px");
+root.addEventListener("scroll",syncHeadingScroll,{passive:true});
+syncHeadingScroll();
+const originalArt=["assets/71f53811ecdef520bf93.png","assets/e49ed9e0ddc18d0df668.png","assets/76f92850efa04137512f.png","assets/acb5cc6800cbf42cca18.png","assets/aa6bf0b42b203fdda817.png"];
+function art(d,i,angle=0){return '<img class="character" alt="Illustration of '+d[0]+'" src="'+originalArt[i]+'" style="--angle:'+angle+'deg">'}
+const photos=[[{"src":"assets/b2d8694e79bcf1c70234.jpg","caption":"Wings open","file":"https://commons.wikimedia.org/wiki/File:PLC3328-2.jpg"},{"src":"assets/1ea236dc1226c3c9c3e9.jpg","caption":"Resting side view","file":"https://commons.wikimedia.org/wiki/File:Plain_Tiger_(Danaus_chrysippus),_Bangalore,_India.jpg"},{"src":"assets/0811caf742e93ea47b15.jpg","caption":"Wing scales close-up","file":"https://commons.wikimedia.org/wiki/File:Plain_tiger_butterfly_wing_scales.jpg"}],[{"src":"assets/8c5c5d918beb642d5fa3.jpg","caption":"Wing pattern","file":"https://commons.wikimedia.org/wiki/File:VanessaAtalanta_Closeup.jpg"},{"src":"assets/e4dba7155d0bb33b36f7.jpg","caption":"Resting side view","file":"https://commons.wikimedia.org/wiki/File:Vanessa_atalanta_side_view_(Germany,Eppelheim).jpg"},{"src":"assets/d8d91b6b47f9848bd6a8.jpg","caption":"Head-on view","file":"https://commons.wikimedia.org/wiki/File:Vanessa_atalanta_Aberystwyth_front.jpg"}],[{"src":"assets/4bc4bb9f97967270ada8.jpg","caption":"Blue upperwings","file":"https://commons.wikimedia.org/wiki/File:Morpho_peleides_2.jpg"},{"src":"assets/2a6da2917938b851c309.jpg","caption":"Underside eyespots","file":"https://commons.wikimedia.org/wiki/File:Blue_Morpho_(Morpho_peleides)_underside_(8420566556).jpg"},{"src":"assets/ec95e4e59ec964e31b8d.jpg","caption":"Female wing markings","file":"https://commons.wikimedia.org/wiki/File:Morpho_peleides_4zz.jpg"}],[{"src":"assets/38c2bfc9711cd3f956f7.jpg","caption":"Wings open","file":"https://commons.wikimedia.org/wiki/File:0_Belle-dame_(Vanessa_cardui)_-_Echinacea_purpurea_-_Havré_(3).jpg"},{"src":"assets/3db5e9a0434f5c065be8.jpg","caption":"Resting side view","file":"https://commons.wikimedia.org/wiki/File:Butterfly_August_2008-3.jpg"},{"src":"assets/57478cf003bdf48d98e6.jpg","caption":"Wing scales close-up","file":"https://commons.wikimedia.org/wiki/File:Крыло_бабочки_репейницы.jpg"}],[{"src":"assets/6a0e847571720981912b.jpg","caption":"Wings open","file":"https://commons.wikimedia.org/wiki/File:Common_Lime_Butterfly_Papilio_demoleus_UP_by_Kadavoor.jpg"},{"src":"assets/64c225267409a7c58617.jpg","caption":"Resting side view","file":"https://commons.wikimedia.org/wiki/File:Lime_butterfly.jpg"},{"src":"assets/53bca78181df562e353b.jpg","caption":"Hindwing spot close-up","file":"https://commons.wikimedia.org/wiki/File:Lime_wings.jpg"}]];
+const fieldNotes=[["Sunny, open habitats","Flower nectar","Milkweed relatives","Orange wings, black tips","Look for orange wings with black forewing tips and white spots. The bright pattern can warn predators that the butterfly is unpleasant to eat. Adults visit flowers in open, sunny places.","Some other butterflies mimic the Plain Tiger’s warning colours."],["Gardens and woodland edges","Nectar and overripe fruit","Nettles","Red bands, white tips","A scarlet band crosses each dark forewing, with white spots near its tip. When it closes its wings, the mottled underside helps it blend into its surroundings.","Red Admirals also feed on juices from fallen fruit."],["Tropical forests of the Americas","Juices from fermenting fruit","Various plants, including legumes","Iridescent blue, brown eyespots","The blue upperwings flash in flight. At rest, the butterfly often folds its wings to reveal a brown underside marked with eyespots. This guide shows the Peleides Blue Morpho.","Microscopic structures on the wing scales reflect light to create that shimmering blue."],["Open areas, meadows and gardens","Flower nectar","Thistles and other host plants","Orange patches, marbled underside","Look for orange and black upperwings with white spots near the tips. The underside is much more muted, with a row of small eyespots on the hindwing.","Painted Ladies migrate between Africa and Europe over successive generations."],["Warm, open areas and gardens","Flower nectar","Citrus and related plants","Cream spots, rounded hindwings","Creamy yellow spots form bands across dark wings. Look near the inner edge of the hindwing for the red spot next to a blue marking. Despite its name, this swallowtail lacks the long hindwing tails seen in many relatives.","Young caterpillars resemble bird droppings, which helps them blend in."]];
+const tigerCutouts=["assets/a694571aa6a3287b9eb3.png","assets/3c7dcf9becfc42d0974e.png"];
+const tigerContours=["M65 233C68 204 133 181 186 168C230 157 258 156 275 164L274 151 260 113 263 111 279 139 290 135 315 88 320 87 297 136 300 146C344 132 402 126 456 129C485 130 511 135 518 148C522 169 506 191 481 214C466 227 448 240 431 250C428 275 419 289 395 302C362 318 323 312 307 288C295 317 274 331 245 327C216 326 184 307 170 282C137 276 101 265 77 249Q65 241 65 233Z","M451 126C474 92 497 80 529 85C633 90 752 157 843 246C943 333 1031 425 1134 554C1232 663 1286 773 1312 914L1352 915 1392 901C1490 830 1573 803 1666 748Q1745 705 1781 738L1780 745Q1755 721 1680 753C1590 807 1504 835 1434 880C1527 836 1613 821 1697 787Q1765 755 1795 783L1794 791Q1764 770 1703 797C1609 833 1515 851 1438 900L1453 938 1448 1001 1411 1042 1447 1115 1482 1151 1560 1165 1559 1174 1482 1165 1434 1124 1400 1051C1366 1093 1325 1127 1273 1154L1236 1162 1203 1144 1178 1120 1136 1162 1095 1222 1050 1240 1045 1231 1084 1211 1125 1151 1152 1125C1039 1172 931 1213 816 1248C750 1270 676 1268 608 1249C532 1233 474 1182 440 1122C398 1048 392 982 394 922C381 867 368 839 393 785C419 731 437 700 450 670C447 603 431 544 410 470C389 399 384 355 384 305C382 233 405 164 451 126Z"];
+function showTigerPhotos(){root.querySelectorAll('.oval').forEach((oval,index)=>{oval.hidden=false;if(index===2){oval.innerHTML='<div class="tiger-palette"><strong>Wing colours</strong><ul><li><i style="--swatch:#e88628"></i>Orange</li><li><i style="--swatch:#f4d277"></i>Pale yellow</li><li><i style="--swatch:#211b1b"></i>Black</li><li><i style="--swatch:#fff"></i>White</li></ul></div>';return;}const side=index===1;if(!side){oval.innerHTML='<img class="tiger-front" alt="Plain Tiger — Wings open" src="assets/85d510aa6eef4e8e5963.png"><span class="tiger-caption">Wings open</span>';return;} const title=side?'Side view':'Wings open'; oval.innerHTML='<svg role="img" aria-label="Plain Tiger — '+title+'" viewBox="'+(side?'350 55 1460 1240':'48 76 488 267')+'"><defs><clipPath id="tiger-photo-'+index+'"><path d="'+tigerContours[index]+'"/></clipPath></defs><image width="'+(side?1800:579)+'" height="'+(side?1350:428)+'" href="'+tigerCutouts[index]+'" clip-path="url(#tiger-photo-'+index+')"/></svg><span class="tiger-caption">'+title+(side?' · Florida Museum':'')+'</span>';});}
+const handwrittenNameBoxes=['546 328 218 33','546 447 234 33','536 551 241 33','531 649 245 32','530 750 332 35'];
+function handwrittenName(index){return '<svg class="lwg-species-name" role="img" aria-label="'+data[index][0]+'" viewBox="'+handwrittenNameBoxes[index]+'"><image href="assets/d7cdfa9ad2e80796515c.jpg" width="2388" height="1668" filter="url(#lwg-name-ink)"/></svg>';}
+const detailNameBoxes=['361 536 522 74',null,'378 733 576 76','366 969 586 74','359 1219 802 76'];
+function detailName(index){
+  const box=detailNameBoxes[index];
+  if(!box)return handwrittenName(index).replace('url(#lwg-name-ink)','url(#lwg-red-name-ink)');
+  return '<svg class="lwg-species-name" role="img" aria-label="'+data[index][0]+'" viewBox="'+box+'"><image href="assets/a067df55794f3398f708.jpg" width="2388" height="1668" filter="url(#lwg-name-ink)"/></svg>';
+}
+const nativeCopy=()=>document.querySelector('#L3482832595 bodycopy');
+function pageNotes(index){const fields=nativeCopy()?.querySelectorAll('h4');return fields?.length===30?Array.from(fields).slice(index*6,index*6+6).map(field=>field.textContent):fieldNotes[index];}
+function setupCopyEditor(){
+if(nativeCopy()?.getAttribute('contenteditable')==='true'&&!find('.lwg-edit-copy')){
+ const editButton=document.createElement('button');editButton.className='lwg-edit-copy';editButton.textContent='Edit text and photos';find('.back').after(editButton);
+ editButton.addEventListener('click',()=>{const editing=document.body.classList.toggle('lwg-editing-copy');editButton.textContent=editing?'Done editing':'Edit text and photos';if(!editing)show(current);});
+}
+}
+function applyNativePhotos(index,name){
+ const copy=nativeCopy();
+ const sections=copy?.querySelectorAll('h3');
+ if(sections?.length!==data.length)return;
+ const start=sections[index],end=sections[index+1];
+ const follows=(a,b)=>Boolean(a.compareDocumentPosition(b)&4);
+ const images=Array.from(copy.querySelectorAll('media-item, img')).filter(image=>!image.parentElement.closest('media-item')&&follows(start,image)&&(!end||follows(image,end)));
+ const frames=root.querySelectorAll('.oval');
+ images.slice(0,frames.length).forEach((source,slot)=>{
+  const image=source.cloneNode(true);
+  image.classList.add('lwg-native-photo');
+  image.setAttribute('alt',name+' — photo '+(slot+1));
+  frames[slot].replaceChildren(image);
+ });
+}
+function show(i){setupCopyEditor();current=(i+data.length)%data.length;const d=data[current];const [name,latin,,,,tags]=d;const [habitat,food,host,markings,description,fact]=pageNotes(current);find('.detail .eyebrow').textContent='Butterfly '+String(current+1).padStart(2,'0')+' / 05 · '+latin;find('h2').setAttribute('aria-label',name);find('h2').innerHTML=detailName(current);find('.tags').innerHTML=tags.split('|').map(t=>'<span class="tag">'+t+'</span>').join('');find('.facts').innerHTML=[['Where I live',habitat],['What I eat',food],['Caterpillar host plants',host],['Look for',markings]].map(([label,value])=>'<div><div class="fact-label">'+label+'</div><div>'+value.replaceAll("&","&amp;").replaceAll("<","&lt;")+'</div></div>').join('');find('.description').textContent=description;find('.didyou div').textContent=fact;detail.classList.toggle('tiger-photos',current===0);find('.art').hidden=false;find('.disclaimer').hidden=true;if(current===0)showTigerPhotos();else root.querySelectorAll('.oval').forEach(oval=>{oval.hidden=false;oval.replaceChildren();});applyNativePhotos(current,name);
+if (['Red Admiral', 'Blue Morpho', 'Painted Lady', 'Lime Swallowtail'].includes(name)) {
+  const panels = [
+    ['.art > .oval', name === 'Lime Swallowtail' ? 'assets/6cc24ffec9c49f9ca76b.png' : name === 'Painted Lady' ? 'assets/87ab07b937d30e7844c3.png' : name === 'Blue Morpho' ? 'assets/2fbd248f5f4d22b11a35.png' : 'assets/52453bb7cd2d7ca41f73.png', 'Wings open – front view'],
+    ['.small-art > .oval:first-child', name === 'Lime Swallowtail' ? 'assets/b5914d6eb7c9cffb727f.png' : name === 'Painted Lady' ? 'assets/ce9b1b413aec623a6ad9.png' : name === 'Blue Morpho' ? 'assets/f3603ebd4e93c612a3c0.png' : 'assets/400f5f989f21f1d1ebf1.png', 'Side view']
+  ];
+  for (const [selector, src, label] of panels) {
+    const panel = find(selector);
+    if (!panel || panel.children.length) continue;
+    const image = new Image();
+    image.className = 'admiral-photo';
+    image.src = src;
+    image.alt = name + ' — ' + label;
+    const caption = document.createElement('div');
+    caption.className = 'admiral-caption';
+    caption.textContent = label;
+    panel.append(image, caption);
+  }
+}
+const wingSamples = {"Painted Lady":"<span class=\"wing-sample\" role=\"img\" aria-label=\"Orange\" style=\"background-position:3.146853146853147% 22.997416020671835%\"></span><span class=\"wing-sample\" role=\"img\" aria-label=\"Yellow\" style=\"background-position:7.823426573426573% 23.320413436692505%\"></span><span class=\"wing-sample\" role=\"img\" aria-label=\"Black\" style=\"background-position:3.0594405594405596% 31.653746770025844%\"></span><span class=\"wing-sample\" role=\"img\" aria-label=\"White\" style=\"background-position:8.041958041958042% 31.653746770025844%\"></span>","Blue Morpho":"<span class=\"wing-sample\" role=\"img\" aria-label=\"Black\" style=\"background-position:17.43881118881119% 23.51421188630491%\"></span><span class=\"wing-sample\" role=\"img\" aria-label=\"Light blue\" style=\"background-position:21.984265734265733% 23.51421188630491%\"></span><span class=\"wing-sample\" role=\"img\" aria-label=\"Dark blue\" style=\"background-position:19.361888111888113% 32.55813953488372%\"></span>","Lime Swallowtail":"<span class=\"wing-sample\" role=\"img\" aria-label=\"Black\" style=\"background-position:32.51748251748251% 23.643410852713178%\"></span><span class=\"wing-sample\" role=\"img\" aria-label=\"White\" style=\"background-position:37.5% 23.837209302325583%\"></span><span class=\"wing-sample\" role=\"img\" aria-label=\"Grey\" style=\"background-position:34.79020979020979% 32.17054263565892%\"></span>","Red Admiral":"<span class=\"wing-sample\" role=\"img\" aria-label=\"Orange\" style=\"background-position:45.67307692307692% 23.901808785529717%\"></span><span class=\"wing-sample\" role=\"img\" aria-label=\"Black\" style=\"background-position:51.35489510489511% 23.837209302325583%\"></span><span class=\"wing-sample\" role=\"img\" aria-label=\"White\" style=\"background-position:48.55769230769231% 32.751937984496124%\"></span>"}[name];
+const wingPanel = find('.small-art > .oval:last-child');
+if (wingSamples && wingPanel && !wingPanel.children.length) {
+  wingPanel.innerHTML = '<div class="wing-colour-panel"><div class="tiger-panel-title">Wing colours</div><div class="wing-samples">' + wingSamples + '</div></div>';
+}
+home.hidden=true;detail.hidden=false;find('h2').focus({preventScroll:true});root.scrollTop=0;}
+function goHome(){detail.hidden=true;home.hidden=false;garden.children[current].focus({preventScroll:true});root.scrollTop=0;}
+data.forEach((d,i)=>{const b=document.createElement('button');b.type='button';b.className='butterfly';b.style.left=d[11]+'%';b.style.top=d[12]+'%';b.style.setProperty('--delay',(-i*.85)+'s');b.setAttribute('aria-label','Learn about the '+d[0]);b.innerHTML=art(d,i)+'<span class="name">'+handwrittenName(i)+'</span>';b.addEventListener('click',()=>show(i));garden.append(b);});
+find('.back').addEventListener('click',goHome);find('.nav button:first-child').addEventListener('click',()=>show(current-1));find('.nav button:last-child').addEventListener('click',()=>show(current+1));find('.hint').addEventListener('click',()=>garden.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'}));root.addEventListener('keydown',e=>{if(detail.hidden)return;if(e.key==='Escape')goHome();if(e.key==='ArrowLeft')show(current-1);if(e.key==='ArrowRight')show(current+1)});
+})();</script>
+<style>
+#lwg .butterfly .lwg-speech {
+  display: block;
+  width: 100%;
+  aspect-ratio: 2.65;
+  object-fit: contain;
+  object-position: center bottom;
+  margin: 0 auto 6px;
+  pointer-events: none;
+}
+</style>
+<script>
+(() => {
+  const bubbles = [
+  {
+    "name": "Plain Tiger",
+    "caption": "Hey, look at my orange wings! My bright colours warn hungry birds to stay away. Pretty clever, right?",
+    "src": "assets/8ce877ef13cd4d1a5e0e.png"
+  },
+  {
+    "name": "Red Admiral",
+    "caption": "Check out my red stripes! I love visiting flowers and sipping sweet nectar. Want to come along?",
+    "src": "assets/ed3b6b848b490151d8b6.png"
+  },
+  {
+    "name": "Blue Morpho",
+    "caption": "Look at my shiny blue wings! I sparkle when the light hits me. Watch me dance!",
+    "src": "assets/f7bd73f5025059d3fc22.png"
+  },
+  {
+    "name": "Painted Lady",
+    "caption": "Hello, little explorer! I travel really long distances. My wings take me on amazing adventures!",
+    "src": "assets/bf9af917016eb0be0fd9.png"
+  },
+  {
+    "name": "Lime Swallowtail",
+    "caption": "Come closer! I love fluttering through the garden. When I was a caterpillar, I had a special smelly defence.",
+    "src": "assets/3180f3732d6081e804a5.png"
+  }
+];
+  function addSpeechBubbles() {
+    for (const { name, src, caption } of bubbles) {
+      const butterfly = document.querySelector('#lwg .garden .butterfly[aria-label="Learn about the '+name+'"]');
+      if (!butterfly || butterfly.querySelector('.lwg-speech')) continue;
+      const image = new Image();
+      image.className = 'lwg-speech';
+      image.id = 'lwg-speech-' + name.toLowerCase().replaceAll(' ', '-');
+      image.src = src;
+      image.alt = caption;
+      butterfly.prepend(image);
+      butterfly.setAttribute('aria-describedby', image.id);
+    }
+  }
+  addSpeechBubbles();
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', addSpeechBubbles, { once: true });
+  }
+})();
+</script>
+
+<style>
+#lwg .oval .tiger-caption .tiger-handwriting { display:block; width:min(170px, 75%); height:auto; margin:0 auto; }
+#lwg .oval .tiger-caption { width:100%; text-align:center; }
+#lwg .oval .tiger-caption .tiger-handwriting--side { width:min(70px, 62%); margin:8px auto 0; }
+#lwg .oval .tiger-palette { width:100%; }
+#lwg .oval .tiger-palette .tiger-handwriting { display:block; width:min(87px, 52%); height:auto; max-height:none; margin:auto; }
+</style>
+<script>
+(() => {
+  const art = document.querySelector('#lwg .art');
+  if (!art) return;
+  function replaceLabel(target, text, modifier) {
+    if (!target || target.classList.contains('tiger-panel-title')) return;
+    target.classList.add('tiger-panel-title', modifier);
+    target.textContent = text;
+  }
+  function updatePlainTiger() {
+    const front = art.querySelector('.tiger-front');
+    if (!front) return;
+    replaceLabel(front.parentElement.querySelector('.tiger-caption'), 'Wings open – front view', 'tiger-panel-title--front');
+    const side = art.querySelector('svg[aria-label="Plain Tiger — Side view"]');
+    replaceLabel(side?.parentElement.querySelector('.tiger-caption'), 'Side view', 'tiger-panel-title--side');
+    const palette = art.querySelector('.tiger-palette');
+    if (palette && !palette.querySelector('.tiger-handwriting')) {
+      palette.innerHTML = "<div class=\"tiger-panel-title tiger-panel-title--palette\">Wing colours</div><svg class=\"tiger-handwriting tiger-swatches\" viewBox=\"0 73 200 237\" role=\"img\" aria-label=\"Wing colours: orange, yellow, black and white\"><svg x=\"5\" y=\"73\" width=\"78\" height=\"74\" viewBox=\"1 73 78 74\" overflow=\"hidden\"><image href=\"assets/e3765dcd3abdd79381c6.png\" width=\"200\" height=\"310\"/></svg><svg x=\"2\" y=\"162\" width=\"84\" height=\"24\" viewBox=\"-5 163 84 24\" overflow=\"hidden\"><image href=\"assets/e3765dcd3abdd79381c6.png\" width=\"200\" height=\"310\"/></svg><svg x=\"117\" y=\"73\" width=\"78\" height=\"74\" viewBox=\"108 77 78 74\" overflow=\"hidden\"><image href=\"assets/e3765dcd3abdd79381c6.png\" width=\"200\" height=\"310\"/></svg><svg x=\"114\" y=\"162\" width=\"84\" height=\"24\" viewBox=\"113 160 84 24\" overflow=\"hidden\"><image href=\"assets/e3765dcd3abdd79381c6.png\" width=\"200\" height=\"310\"/></svg><svg x=\"5\" y=\"206\" width=\"78\" height=\"74\" viewBox=\"-1 206 78 74\" overflow=\"hidden\"><image href=\"assets/e3765dcd3abdd79381c6.png\" width=\"200\" height=\"310\"/></svg><svg x=\"2\" y=\"287\" width=\"84\" height=\"24\" viewBox=\"-7 288 84 24\" overflow=\"hidden\"><image href=\"assets/e3765dcd3abdd79381c6.png\" width=\"200\" height=\"310\"/></svg><svg x=\"117\" y=\"206\" width=\"78\" height=\"74\" viewBox=\"113 206 78 74\" overflow=\"hidden\"><image href=\"assets/e3765dcd3abdd79381c6.png\" width=\"200\" height=\"310\"/></svg><svg x=\"114\" y=\"287\" width=\"84\" height=\"24\" viewBox=\"110 289 84 24\" overflow=\"hidden\"><image href=\"assets/e3765dcd3abdd79381c6.png\" width=\"200\" height=\"310\"/></svg></svg>";
+    }
+  }
+  new MutationObserver(updatePlainTiger).observe(art, { childList: true, subtree: true });
+  updatePlainTiger();
+})();
+</script>
+
+<style>
+#lwg .oval .tiger-palette { position:relative; }
+#lwg .oval .tiger-palette .tiger-handwriting { clip-path:inset(15% 0 0); }
+</style>
+
+<style>#lwg .oval .tiger-palette .tiger-swatches { clip-path:none; width:min(87px, 52%) !important; height:auto !important; max-height:none !important; aspect-ratio:200 / 237; }</style>
+
+<style>
+#lwg .oval .tiger-panel-title {
+  display:block;
+  font:500 13px/1.3 "DM Sans", Arial, sans-serif !important;
+  letter-spacing:normal;
+  text-transform:none;
+  text-align:center;
+  color:#50362a;
+}
+#lwg .oval .tiger-panel-title--front { font-size:clamp(10px, 2.1vw, 14px) !important; padding:0 8px; }
+#lwg .oval .tiger-panel-title--side { margin-top:8px; }
+#lwg .oval .tiger-panel-title--palette { position:absolute; top:-2px; left:0; width:100%; }
+</style>
+
+<style>
+#lwg .detail .didyou {
+  padding: clamp(16px, 3vw, 24px);
+  border: 0;
+  border-radius: 16px;
+  background: #f1c6db;
+  color: inherit;
+  font-family: 'DM Sans', Arial, sans-serif;
+  line-height: 1.55;
+}
+#lwg .detail .didyou strong {
+  display: block;
+  margin-bottom: 6px;
+  font-family: inherit;
+  font-weight: 700;
+  text-transform: none;
+  letter-spacing: normal;
+}
+</style>
+
+<style>#lwg .detail .didyou { font-style: normal; }</style>
+
+<svg width="0" height="0" aria-hidden="true" style="position:absolute;pointer-events:none">
+  <defs>
+    <filter id="lwg-pencil-edge" x="-10%" y="-18%" width="120%" height="136%" color-interpolation-filters="sRGB">
+      <feComponentTransfer in="SourceAlpha" result="silhouette"><feFuncA type="discrete" tableValues="0 1"/></feComponentTransfer>
+      <feMorphology in="silhouette" operator="dilate" radius="1.65" result="extended"/>
+      <feTurbulence type="fractalNoise" baseFrequency=".78" numOctaves="2" seed="8" result="noise"/>
+      <feColorMatrix in="noise" type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  2.1 0 0 0 -.47" result="whiteGrain"/>
+      <feComposite in="whiteGrain" in2="extended" operator="in" result="grainInsideEdge"/>
+      <feComposite in="grainInsideEdge" in2="silhouette" operator="out" result="outline"/>
+      <feMerge><feMergeNode in="outline"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+</svg>
+<style>#lwg .butterfly .lwg-speech { filter:url(#lwg-pencil-edge); }</style>
+
+<style>
+#lwg .detail .tags .tag {
+  background-color: var(--lwg-tag-fill);
+  border-color: var(--lwg-tag-fill);
+  color: #fff;
+  font-weight: 700;
+}
+#lwg .detail:has(h2[aria-label="Plain Tiger"]) { --lwg-tag-fill: #eeacb0; }
+#lwg .detail:has(h2[aria-label="Red Admiral"]) { --lwg-tag-fill: #e5c2d1; }
+#lwg .detail:has(h2[aria-label="Blue Morpho"]) { --lwg-tag-fill: #b0d6d8; }
+#lwg .detail:has(h2[aria-label="Painted Lady"]) { --lwg-tag-fill: #c2bed5; }
+#lwg .detail:has(h2[aria-label="Lime Swallowtail"]) { --lwg-tag-fill: #d4dfaa; }
+</style>
+
+<style>
+#lwg .art .oval:has(.admiral-photo) { display:flex; flex-direction:column; justify-content:center; align-items:center; gap:8px; }
+#lwg .art .oval .admiral-photo { display:block; width:88%; height:64%; object-fit:contain; }
+#lwg .art .oval .admiral-caption { text-align:center; font:500 clamp(10px, 2vw, 13px)/1.3 'DM Sans', Arial, sans-serif; color:#50362a; }
+</style>
+
+<style>#lwg .detail .art .oval > img.admiral-photo { width: 113%; height: 64%; flex: none; }
+#lwg .detail .art .small-art .oval > img.admiral-photo { width: 100%; height: 87%; }</style>
+
+<style>
+#lwg .detail:has(h2[aria-label="Painted Lady"]) .art .small-art .oval > img.admiral-photo { transform: scale(1.17); }
+</style>
+
+<style>
+#lwg .oval .wing-colour-panel { display:grid; justify-items:center; gap:6px; width:100%; }
+#lwg .oval .wing-samples { display:flex; flex-wrap:wrap; justify-content:center; column-gap:4px; row-gap:3px; width:min(88px, 100%); }
+#lwg .oval .wing-sample { display:block; width:calc(50% - 2px); aspect-ratio:100 / 120; background-image:url('assets/bc6a804c660f179e701a.jpg'); background-size:2388% auto; background-repeat:no-repeat; mix-blend-mode:multiply; }
+</style>
+
+<style>#lwg .oval .wing-samples .wing-sample { position:static; inset:auto; padding:0; background-color:transparent; height:auto; flex:0 0 calc(50% - 2px); }</style>
+
+<style>#lwg .wing-sample[aria-label="Light blue"] { background-position-x:22.38% !important; }</style>
+
+<style>
+#lwg .oval .wing-colour-panel .tiger-panel-title,
+#lwg .oval .tiger-panel-title--palette { display:none; }
+</style>
+
+<style>#lwg .home header .home-intro { max-width:46ch; margin:10px auto 4px; padding:0 8px; font-family:inherit; font-size:clamp(13px, 1.5vw, 16px); line-height:1.5; letter-spacing:normal; }</style>
+
+<style>#lwg .home header .home-intro { font-family:Rubik, 'DM Sans', sans-serif; font-weight:400; color:#fff; text-transform:uppercase; letter-spacing:.065em; max-width:55ch; }</style>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><filter id="lwg-paper-key" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  -6 -10 -4 0 19.5"/></filter></defs></svg>
+<style>
+#lwg .garden .butterfly .character { width:100% !important; height:205px !important; object-fit:contain; transform:none !important; }
+#lwg .butterfly .lwg-new-speech { display:block; width:100%; height:78px; margin:0 auto 8px; overflow:hidden; border:0; outline:0; transform:none !important; }
+</style>
+<script>
+(() => {
+  const replacements = [{"name":"Plain Tiger","src":"assets/3d955c9fbbd29d58974f.png","cloud":"<svg class=\"lwg-speech lwg-new-speech\" id=\"lwg-speech-plain-tiger\" viewBox=\"165 723 1095 335\" role=\"img\" aria-label=\"Plain Tiger speech bubble\"><image href=\"assets/547e60ed39d0b336fe4e.jpg\" width=\"3775\" height=\"2670\" filter=\"url(#lwg-paper-key)\"/></svg>"},{"name":"Red Admiral","src":"assets/0485581521e0308486e1.png","cloud":"<svg class=\"lwg-speech lwg-new-speech\" id=\"lwg-speech-red-admiral\" viewBox=\"1350 738 1115 377\" role=\"img\" aria-label=\"Red Admiral speech bubble\"><image href=\"assets/547e60ed39d0b336fe4e.jpg\" width=\"3775\" height=\"2670\" filter=\"url(#lwg-paper-key)\"/></svg>"},{"name":"Blue Morpho","src":"assets/ed1f7e14d1cef6b3fdf6.png","cloud":"<svg class=\"lwg-speech lwg-new-speech\" id=\"lwg-speech-blue-morpho\" viewBox=\"2570 756 930 355\" role=\"img\" aria-label=\"Blue Morpho speech bubble\"><image href=\"assets/547e60ed39d0b336fe4e.jpg\" width=\"3775\" height=\"2670\" filter=\"url(#lwg-paper-key)\"/></svg>"},{"name":"Painted Lady","src":"assets/3546c51cd898b7fd1744.png","cloud":"<svg class=\"lwg-speech lwg-new-speech\" id=\"lwg-speech-painted-lady\" viewBox=\"200 1610 1120 345\" role=\"img\" aria-label=\"Painted Lady speech bubble\"><image href=\"assets/547e60ed39d0b336fe4e.jpg\" width=\"3775\" height=\"2670\" filter=\"url(#lwg-paper-key)\"/></svg>"},{"name":"Lime Swallowtail","src":"assets/b3ecf14b8f6d1806587d.png","cloud":"<svg class=\"lwg-speech lwg-new-speech\" id=\"lwg-speech-lime-swallowtail\" viewBox=\"2240 1610 1130 345\" role=\"img\" aria-label=\"Lime Swallowtail speech bubble\"><image href=\"assets/547e60ed39d0b336fe4e.jpg\" width=\"3775\" height=\"2670\" filter=\"url(#lwg-paper-key)\"/></svg>"}];
+  for (const { name, src, cloud } of replacements) {
+    const button = document.querySelector('#lwg .garden .butterfly[aria-label="Learn about the '+name+'"]');
+    if (!button) continue;
+    const character = button.querySelector('.character');
+    character.src = src;
+    const speech = button.querySelector('.lwg-speech');
+    const template = document.createElement('template');
+    template.innerHTML = cloud;
+    const updated = template.content.firstElementChild;
+    updated.setAttribute('aria-label', speech.alt || speech.getAttribute('aria-label') || name);
+    speech.replaceWith(updated);
+  }
+})();
+</script>
+
+<style>
+#lwg .garden{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:none;max-width:1120px;gap:36px 40px;align-items:start;}
+#lwg .garden .butterfly,#lwg .garden .butterfly:last-child{max-width:520px;width:100%;grid-column:auto;}
+#lwg .garden .butterfly:last-child{grid-column:1/-1;width:calc((100% - 40px)/2);}
+#lwg .garden .butterfly .character{width:205px !important;height:205px !important;max-width:100%;margin-inline:auto;}
+#lwg .butterfly .lwg-new-speech{height:auto !important;aspect-ratio:2.7;width:100%;margin-bottom:12px;}
+@media(max-width:700px){#lwg .garden{grid-template-columns:1fr;max-width:560px;gap:30px;padding-inline:18px;}#lwg .garden .butterfly:last-child{grid-column:auto;width:100%;}}
+</style>
+<style>
+#lwg .garden{grid-template-columns:repeat(6,minmax(0,1fr));max-width:1080px;gap:26px 24px;}
+#lwg .garden .butterfly,#lwg .garden .butterfly:last-child{grid-column:span 2;width:100%;max-width:320px;}
+#lwg .garden .butterfly:nth-child(4){grid-column:2/span 2;}
+#lwg .garden .butterfly:nth-child(5){grid-column:4/span 2;}
+#lwg .butterfly .lwg-new-speech{max-width:310px;aspect-ratio:2.9;margin:0 auto 8px;}
+@media(max-width:700px){#lwg .garden{grid-template-columns:1fr;max-width:360px;gap:24px;}#lwg .garden .butterfly,#lwg .garden .butterfly:nth-child(4),#lwg .garden .butterfly:nth-child(5){grid-column:auto;width:100%;}}
+</style>
+<style>
+#lwg .museum-entry{width:min(650px,calc(100% - 36px));margin:20px auto 32px;padding:26px;text-align:center;border:2px solid #fff9;border-radius:25px;background:#f6d5e2;color:#512a42;box-shadow:0 8px 24px #75425c12}
+#lwg .museum-entry h3{font:800 clamp(20px,3vw,27px)/1.25 Rubik,'DM Sans',sans-serif;margin:8px 0 12px;letter-spacing:0;text-transform:none}
+#lwg .museum-entry p{font:400 15px/1.65 'DM Sans',sans-serif;margin:8px 0 18px}
+#lwg .museum-btn{display:inline-block;background:#81516d;color:white;border:2px solid transparent;border-radius:30px;padding:12px 22px;font:700 15px/1.3 'DM Sans',sans-serif;cursor:pointer}
+#lwg .museum-btn:focus-visible,#lwg .museum-back:focus-visible,#lwg .museum select:focus-visible,#lwg .museum summary:focus-visible{outline:3px solid #3983aa;outline-offset:4px}
+#lwg .museum{min-height:100%;padding:30px clamp(18px,5vw,80px) 60px;background:radial-gradient(ellipse at top,#f8dce6,#fff0f5 70%);color:#512a42}
+#lwg .museum-back{background:none;border:0;color:#653650;padding:12px 0;font:600 14px 'DM Sans',sans-serif}
+#lwg .museum header{padding:25px 0 28px;max-width:740px;margin:auto}
+#lwg .museum h2{font:800 clamp(28px,5vw,48px)/1.18 Rubik,'DM Sans',sans-serif;font-style:normal;margin:12px 0 18px;letter-spacing:-.02em}
+#lwg .museum header p{font:400 17px/1.7 'DM Sans',sans-serif;color:#623c52;letter-spacing:0}
+#lwg .museum-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px;max-width:1050px;margin:0 auto}
+#lwg .museum-card{overflow:hidden;border-radius:22px;background:#fffafc;border:2px solid #fff;box-shadow:0 8px 24px #75425c14}
+#lwg .museum-card figure{margin:0;background:#332f33}
+#lwg .museum-card img{display:block;width:100%;height:auto;aspect-ratio:1279/1706;object-fit:contain}
+#lwg .museum-card figcaption{padding:10px 15px;background:#f3d7e5;font-size:13px;line-height:1.5}
+#lwg .museum-card-body{padding:20px}
+#lwg .museum-card label{display:block;font-weight:700;font-size:16px;margin-bottom:9px}
+#lwg .museum-card select{font:400 16px 'DM Sans',sans-serif;width:100%;padding:12px;border-radius:12px;border:1px solid #c99bb1;background:white;color:#512a42}
+#lwg .museum-card details{margin-top:17px;line-height:1.7;font-size:15px}
+#lwg .museum-card summary{cursor:pointer;font-weight:700;color:#81516d;padding:4px 0}
+#lwg .museum-card details p{margin:10px 0 0}
+#lwg .museum-footer{max-width:650px;text-align:center;margin:36px auto 0;line-height:1.7}
+@media(max-width:700px){#lwg .museum-grid{grid-template-columns:1fr}#lwg .museum{padding-inline:18px}}
+</style>
+<script>
+(()=>{
+const root=document.querySelector('#lwg');if(!root||root.querySelector('.museum'))return;
+const home=root.querySelector('.home'),detail=root.querySelector('.detail');if(!home||!detail)return;
+const photos=[{"src": "assets/485e06a4825f39d78e8c.jpg", "alt": "A museum display with a large blue butterfly and smaller patterned butterflies", "hint": "Look at the bright blue wings. Can you also find a pale band? Compare the markings, not just the colour."}, {"src": "assets/5c197d64eb7e6ea5dd5f.jpg", "alt": "Orange and patterned butterflies in a museum display", "hint": "Find an orange butterfly. Are its wings plain, striped or spotted? More than one kind is on display."}, {"src": "assets/766b26973ad93d7a352f.jpg", "alt": "A wide museum display with many different butterflies", "hint": "Try finding two butterflies with similar markings. Then find one that looks different."}, {"src": "assets/89b3192e57872478339b.jpg", "alt": "Orange butterflies with dark edges and white spots in a museum display", "hint": "Look for orange wings, dark edges and small white spots. Which butterfly from the garden does that remind you of?"}, {"src": "assets/7901e59474e9312be0ca.jpg", "alt": "Dark butterflies with orange bands beside smaller pale butterflies in a museum display", "hint": "Look for dark wings with orange bands and white spots near the tips. Which garden butterfly has a similar pattern?"}];
+const section=document.createElement('section');section.className='museum';section.hidden=true;section.setAttribute('aria-labelledby','museum-title');
+section.innerHTML=`<button type="button" class="museum-back">← Back to the butterflies</button><header><div class="eyebrow">A visit to the Natural History Museum</div><h2 id="museum-title" tabindex="-1">Can you recognise these butterflies?</h2><p>You have met our five butterfly friends. Now look closely at these museum photographs. Which familiar colours and patterns can you spot?</p><p>Some photographs show several kinds of butterfly. Make a guess, then open a clue!</p></header><div class="museum-grid"></div><div class="museum-footer"><p>Well spotted, little explorer! You can go back to the garden to compare the wing colours and markings.</p><button type="button" class="museum-btn museum-finish">Back to the garden</button><p>Photographs taken by the website creator at the Natural History Museum.</p></div>`;
+root.append(section);
+const options=['Choose your guess…','Plain Tiger','Red Admiral','Blue Morpho','Painted Lady','Lime Swallowtail','Something different / I am not sure yet'];
+photos.forEach((photo,i)=>{const card=document.createElement('article');card.className='museum-card';
+card.innerHTML=`<figure><img loading="lazy" decoding="async" width="1279" height="1706"><figcaption>Museum photograph ${i+1} · Look closely at the wings</figcaption></figure><div class="museum-card-body"><label for="museum-guess-${i}">My guess</label><select id="museum-guess-${i}"></select><details><summary>Show me a clue</summary><p></p></details></div>`;
+const img=card.querySelector('img');img.src=photo.src;img.alt=photo.alt;
+card.querySelector('details p').textContent=photo.hint;
+options.forEach((label,j)=>{const option=document.createElement('option');option.textContent=label;option.value=j?label:'';card.querySelector('select').append(option)});
+section.querySelector('.museum-grid').append(card)});
+let origin=home,trigger=null;
+function open(event){origin=detail.hidden?home:detail;trigger=event.currentTarget;home.hidden=true;detail.hidden=true;section.hidden=false;root.scrollTop=0;section.querySelector('h2').focus({preventScroll:true})}
+function close(toGarden=false){section.hidden=true;if(toGarden){home.hidden=false;detail.hidden=true}else origin.hidden=false;root.scrollTop=0;const target=toGarden?home.querySelector('.butterfly'):trigger;if(target)target.focus({preventScroll:true})}
+section.querySelector('.museum-back').addEventListener('click',()=>close());section.querySelector('.museum-finish').addEventListener('click',()=>close(true));
+section.addEventListener('keydown',event=>{if(event.key==='Escape'){event.stopPropagation();close()}});
+function entry(){const el=document.createElement('aside');el.className='museum-entry';el.innerHTML='<div class="eyebrow">One last adventure</div><h3>Can you recognise these butterflies?</h3><p>Finished exploring? Try spotting familiar butterflies in my museum photographs.</p><button type="button" class="museum-btn">Explore the museum photographs →</button>';el.querySelector('button').addEventListener('click',open);return el}
+const homeEntry=entry();home.insertBefore(homeEntry,home.querySelector('.footer'));
+const detailEntry=entry();detail.append(detailEntry);
+function sync(){detailEntry.hidden=detail.querySelector('h2')?.getAttribute('aria-label')!=='Lime Swallowtail'}
+new MutationObserver(sync).observe(detail.querySelector('h2'),{attributes:true,attributeFilter:['aria-label']});sync();
+})();
+</script>
+</body></html>
